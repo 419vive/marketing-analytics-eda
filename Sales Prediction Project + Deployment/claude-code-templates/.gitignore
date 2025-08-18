@@ -1,6 +1,0 @@
-.env
-node_modules
-dist
-coverage
-.DS_Storetemp-gh-pages/
-.vercel
